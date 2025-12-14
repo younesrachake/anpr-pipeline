@@ -1,0 +1,8 @@
+data_dir: data\synth
+charset: 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ
+img_h: 32
+epochs: 25
+batch_size: 32
+lr: 0.001
+seed: 42
+val_ratio: 0.1

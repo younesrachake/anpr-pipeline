@@ -1,0 +1,7 @@
+path: ./data
+train: synth/images
+val: synth/images
+test: synth/images
+
+names:
+  0: license_plate
